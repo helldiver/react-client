@@ -1,0 +1,17 @@
+{
+  "deletedAt": null,
+  "type": "elecMeter",
+  "uid": "AC_M1_5_KWH",
+  "name": "",
+  "info": {
+    "feature": "空調",
+    "ACSysType": "冰水系統",
+    "ACEquipName": "冷卻水泵浦",
+    "ACEquipType": "泵浦",
+    "space": [null],
+    "parentDevice": "5d285525350b077cdce7647b"
+  },
+  "createdAt": "2019-07-12T09:38:46.547Z",
+  "updatedAt": "2019-07-12T09:38:46.547Z",
+  "id": "5d285526350b077cdce76486"
+}

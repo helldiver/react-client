@@ -1,0 +1,117 @@
+{
+  "colors": ["#ff7043", "#0DFFE5", "#0CC3E8", "#008FFF", "#0C4EE8", "#0D15FF"],
+  "chart": {
+    "backgroundColor": "#212121",
+    "style": {
+      "fontFamily": "Inconsolata",
+      "color": "#4e4f4a"
+    }
+  },
+  "credits": {
+    "enabled": false
+  },
+  "title": {
+    "style": {
+      "color": "#4e4f4a"
+    },
+    "align": "left"
+  },
+  "subtitle": {
+    "style": {
+      "color": "#4e4f4a"
+    },
+    "align": "left"
+  },
+  "legend": {
+    "align": "right",
+    "verticalAlign": "bottom",
+    "itemStyle": {
+      "fontFamily": "微軟正黑體",
+      "fontWeight": "700",
+      "fontSize": "1rem",
+      "color": "#FFFFFF"
+    },
+    "itemHoverStyle": {
+      "color": "#53B49D"
+    }
+  },
+  "tooltip": {
+    "style": {
+      "color": "#FFFFFF",
+      "fontSize": "1rem",
+      "fontWeight": "700",
+      "fontFamily": "微軟正黑體"
+    },
+    "backgroundColor": "rgba(84, 209, 178, 0.3)"
+  },
+  "plotOptions": {
+    "series": {
+      "borderWidth": 0
+    }
+  },
+  "xAxis": {
+    "gridLineDashStyle": "Dot",
+    "gridLineWidth": 1,
+    "gridLineColor": "#4e4f4a",
+    "lineColor": "#4e4f4a",
+    "minorGridLineColor": "#4e4f4a",
+    "tickColor": "#4e4f4a",
+    "tickWidth": 1,
+    "labels": {
+      "style": {
+        "color": "#FFFFFF",
+        "fontSize": ".7rem",
+        "fontFamily": "微軟正黑體"
+      }
+    },
+    "title": {
+      "style": {
+        "color": "#FFFFFF",
+        "fontSize": ".875rem",
+        "fontFamily": "微軟正黑體"
+      }
+    }
+  },
+  "yAxis": {
+    "gridLineDashStyle": "Dot",
+    "gridLineColor": "#4e4f4a",
+    "lineColor": "#4e4f4a",
+    "minorGridLineColor": "#4e4f4a",
+    "tickColor": "#4e4f4a",
+    "tickWidth": 1,
+    "title": {
+      "style": {
+        "color": "#FFFFFF",
+        "fontSize": ".875rem",
+        "fontFamily": "微軟正黑體"
+      }
+    }
+  },
+  "responsive": {
+    "rules": [
+      {
+        "condition": {
+          "maxWidth": 700
+        },
+        "chartOptions": {
+          "chart": {
+            "scrollablePlotArea": {
+              "minWidth": 600,
+              "scrollPositionX": 1
+            }
+          },
+          "legend": {
+            "align": "center",
+            "verticalAlign": "bottom",
+            "layout": "horizontal",
+            "itemStyle": {
+              "fontSize": ".8rem"
+            },
+            "margin": 0,
+            "itemMarginBottom": 5
+          }
+        }
+      }
+    ]
+  }
+}
